@@ -1,0 +1,27 @@
+{
+  "query": "地域連携実績と広報設計",
+  "answer": "関連文書から次の根拠が確認できます。 city-001-requirements.txt: 応募条件: 地域事業者や住民との協働体制を明記すること。 評価観点: 企画力、地域連携実績、広報設計、KPI の妥当性。",
+  "total_hits": 2,
+  "fallback_used": false,
+  "citations": [
+    {
+      "citation_id": "document:33333333-3333-3333-3333-333333333333",
+      "document_id": "44444444-4444-4444-4444-444444444444",
+      "competition_id": "22222222-2222-2222-2222-222222222222",
+      "source_type": "competition_document",
+      "document_role": "attachment",
+      "file_name": "city-001-requirements.txt",
+      "source_url": "https://example.com/competitions/city-001/requirements",
+      "chunk_index": 0,
+      "snippet": "応募条件: 地域事業者や住民との協働体制を明記すること。 評価観点: 企画力、地域連携実績、広報設計、KPI の妥当性。",
+      "score": 0.8442,
+      "access_scope": "community",
+      "metadata": {
+        "source_type": "competition_document",
+        "document_role": "attachment",
+        "file_name": "city-001-requirements.txt"
+      }
+    }
+  ]
+}
+

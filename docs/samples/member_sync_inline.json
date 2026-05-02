@@ -1,0 +1,7 @@
+{
+  "source_name": "sample_member_csv_inline",
+  "actor_id": "local-operator",
+  "disable_missing": false,
+  "csv_content": "external_key,name,member_type,organization,skills,interests,availability_status,availability_hours_per_week,experience_text,visibility_scope,is_active\nmem-001,山田花子,planner,合同会社A,企画;リサーチ,地域活性;教育,available,12,地域プロジェクト設計とWS設計の実績あり,community,true\nmem-002,佐藤健,designer,合同会社B,デザイン;広報,観光;文化,partial,8,観光系グラフィックと冊子制作の実績あり,community,true\nmem-003,中村葵,pm,一般社団法人C,PM;ファシリテーション,福祉;コミュニティ,available,10,行政連携案件のPM経験あり,community,true\n"
+}
+

@@ -1,0 +1,78 @@
+{
+  "suggestion_id": "55555555-5555-5555-5555-555555555555",
+  "competition_id": "22222222-2222-2222-2222-222222222222",
+  "evaluation_id": "11111111-1111-1111-1111-111111111111",
+  "version_no": 1,
+  "generated_at": "2026-04-17T13:00:00+09:00",
+  "required_roles": ["企画責任者", "PM / ディレクター", "リサーチ", "実行オペレーション", "広報 / PR"],
+  "variants": [
+    {
+      "variant_key": "stable",
+      "title": "安定実行型",
+      "summary": "地域共創プロジェクト公募 2026 に対して `安定実行型` の観点で組んだ候補チーム案です。",
+      "team_score": 0.78,
+      "assignments": [
+        {
+          "role_key": "planner",
+          "role_label": "企画責任者",
+          "member_id": "11111111-1111-1111-1111-111111111111",
+          "member_name": "山田花子",
+          "organization": "合同会社A",
+          "availability_score": 0.91,
+          "compatibility_score": 0.79,
+          "role_fit_score": 0.88,
+          "final_score": 0.85,
+          "rationale": "企画責任者 に必要な要素と `山田花子` のスキル・実績の一致度をもとに算出しています。",
+          "philosophy_warning": null
+        },
+        {
+          "role_key": "pm",
+          "role_label": "PM / ディレクター",
+          "member_id": "33333333-3333-3333-3333-333333333333",
+          "member_name": "中村葵",
+          "organization": "一般社団法人C",
+          "availability_score": 0.88,
+          "compatibility_score": 0.76,
+          "role_fit_score": 0.81,
+          "final_score": 0.81,
+          "rationale": "PM / ディレクター に必要な要素と `中村葵` のスキル・実績の一致度をもとに算出しています。",
+          "philosophy_warning": null
+        }
+      ],
+      "missing_roles": [],
+      "warnings": [],
+      "risk_comments": ["人間レビュー前提で、声がけ順序と兼務可否を確認してください。"]
+    },
+    {
+      "variant_key": "concept_first",
+      "title": "企画先行型",
+      "summary": "地域共創プロジェクト公募 2026 に対して `企画先行型` の観点で組んだ候補チーム案です。",
+      "team_score": 0.74,
+      "assignments": [],
+      "missing_roles": ["広報 / PR"],
+      "warnings": ["広報 / PR に適した候補が不足しています。"],
+      "risk_comments": ["稼働に余裕が少ない候補が含まれます。"]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "document:33333333-3333-3333-3333-333333333333",
+      "document_id": "44444444-4444-4444-4444-444444444444",
+      "competition_id": "22222222-2222-2222-2222-222222222222",
+      "source_type": "competition_document",
+      "document_role": "attachment",
+      "file_name": "city-001-requirements.txt",
+      "source_url": "https://example.com/competitions/city-001/requirements",
+      "chunk_index": 0,
+      "snippet": "応募条件: 地域事業者や住民との協働体制を明記すること。 評価観点: 企画力、地域連携実績、広報設計、KPI の妥当性。",
+      "score": 0.8442,
+      "access_scope": "community",
+      "metadata": {
+        "source_type": "competition_document",
+        "document_role": "attachment",
+        "file_name": "city-001-requirements.txt"
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,54 @@
+{
+  "session_id": "66666666-6666-6666-6666-666666666666",
+  "current_stage": "refine",
+  "assistant_message": {
+    "id": "77777777-7777-7777-7777-777777777777",
+    "role": "assistant",
+    "message_text": "## 企画整理\n現在のステージは `refine` を想定しています。 企画の面白さは人が決める前提で、方向性は固定しすぎず複数案で整理します。 応募要件との接続がまだ弱いので、まず要件とのズレを埋める質問を優先します。\n\n## 改善オプション\n- Option A: 対象者を絞り、参加後の変化を明確にする企画に寄せる。\n- Option B: 既存の地域資源を再編集し、運営負荷を抑えつつ差別化する。\n- Option C: 体制先行で実現可能性を上げ、兼務を抑えた進め方に寄せる。\n\n## 確認したいこと\n- 誰を最重要の対象に置くかを先に決めたいです。最優先の相手は誰ですか。\n- 成果の見立てが薄いので、何が起きたら成功とみなすかを教えてください。\n\n## チーム案\n- 安定実行型: 山田花子, 中村葵\n- 企画先行型: 山田花子, 佐藤健\n\n## 次の論点\n- 応募要件とのズレ修正\n- 実施導線の具体化\n- KPI と効果測定\n\n## 根拠\n- city-001-requirements.txt: 応募条件: 地域事業者や住民との協働体制を明記すること。 評価観点: 企画力、地域連携実績、広報設計、KPI の妥当性。",
+    "citations_json": [
+      {
+        "citation_id": "document:33333333-3333-3333-3333-333333333333",
+        "document_id": "44444444-4444-4444-4444-444444444444",
+        "competition_id": "22222222-2222-2222-2222-222222222222",
+        "source_type": "competition_document",
+        "document_role": "attachment",
+        "file_name": "city-001-requirements.txt",
+        "source_url": "https://example.com/competitions/city-001/requirements",
+        "chunk_index": 0,
+        "snippet": "応募条件: 地域事業者や住民との協働体制を明記すること。 評価観点: 企画力、地域連携実績、広報設計、KPI の妥当性。",
+        "score": 0.8442,
+        "access_scope": "community",
+        "metadata": {
+          "source_type": "competition_document",
+          "document_role": "attachment",
+          "file_name": "city-001-requirements.txt"
+        }
+      }
+    ],
+    "created_at": "2026-04-17T13:10:00+09:00"
+  },
+  "philosophy_warnings": [],
+  "questions": [
+    "誰を最重要の対象に置くかを先に決めたいです。最優先の相手は誰ですか。",
+    "成果の見立てが薄いので、何が起きたら成功とみなすかを教えてください。"
+  ],
+  "next_points": [
+    "応募要件とのズレ修正",
+    "実施導線の具体化",
+    "KPI と効果測定"
+  ],
+  "team_suggestions": [
+    {
+      "variant_key": "stable",
+      "title": "安定実行型",
+      "summary": "地域共創プロジェクト公募 2026 に対して `安定実行型` の観点で組んだ候補チーム案です。",
+      "team_score": 0.78,
+      "assignments": [],
+      "missing_roles": [],
+      "warnings": [],
+      "risk_comments": ["人間レビュー前提で、声がけ順序と兼務可否を確認してください。"]
+    }
+  ],
+  "fallback_used": false
+}
+

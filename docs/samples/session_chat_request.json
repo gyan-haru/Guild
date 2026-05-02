@@ -1,0 +1,9 @@
+{
+  "message": "面白さは残したいですが、要件とのズレがないかを見たいです。ワークショップと回遊導線のどちらを中核にすべきか迷っています。",
+  "actor_id": "local-planner",
+  "requested_stage": "refine",
+  "access_scope": "community",
+  "top_k_citations": 3,
+  "include_team_suggestions": true
+}
+

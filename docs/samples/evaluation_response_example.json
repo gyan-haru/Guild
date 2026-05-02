@@ -1,0 +1,41 @@
+{
+  "id": "11111111-1111-1111-1111-111111111111",
+  "competition_id": "22222222-2222-2222-2222-222222222222",
+  "score": 0.7325,
+  "status": "applicable",
+  "explanation": "案件 `地域共創プロジェクト公募 2026` の初期評価は `applicable` です。 総合スコアは 0.73、confidence は 0.67 です。 必要スキルに対して候補メンバーの一致が見られます (planning: 山田花子, research: 山田花子, operations: 中村葵)。 主な根拠文書は `city-001-requirements.txt` の該当箇所です。",
+  "confidence": 0.67,
+  "score_breakdown_json": {
+    "skill_match": 1.0,
+    "track_record_match": 0.61,
+    "capacity_fit": 0.78,
+    "deadline_feasibility": 0.85,
+    "philosophy_alignment": 0.72,
+    "strategic_fit": 0.63
+  },
+  "blockers_json": [],
+  "citations_json": [
+    {
+      "citation_id": "document:33333333-3333-3333-3333-333333333333",
+      "document_id": "44444444-4444-4444-4444-444444444444",
+      "competition_id": "22222222-2222-2222-2222-222222222222",
+      "source_type": "competition_document",
+      "document_role": "attachment",
+      "file_name": "city-001-requirements.txt",
+      "source_url": "https://example.com/competitions/city-001/requirements",
+      "chunk_index": 0,
+      "snippet": "応募条件: 地域事業者や住民との協働体制を明記すること。 評価観点: 企画力、地域連携実績、広報設計、KPI の妥当性。",
+      "score": 0.8442,
+      "access_scope": "community",
+      "metadata": {
+        "source_type": "competition_document",
+        "document_role": "attachment",
+        "file_name": "city-001-requirements.txt"
+      }
+    }
+  ],
+  "recommended_next_action": "人間レビューに回し、候補メンバーへの打診可否を確認してください。",
+  "created_by": "local-operator",
+  "created_at": "2026-04-17T12:00:00+09:00"
+}
+

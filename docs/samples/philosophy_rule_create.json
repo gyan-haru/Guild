@@ -1,0 +1,8 @@
+{
+  "name": "当事者性を欠く提案は採用しない",
+  "description": "地域や参加者の当事者性が薄い企画は初期段階で warning 対象とする。",
+  "rule_type": "warning",
+  "severity": "high",
+  "is_active": true
+}
+

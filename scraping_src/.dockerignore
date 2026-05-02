@@ -1,0 +1,24 @@
+.git
+.venv
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment files and secrets
+.env
+.env.local
+.env.*
+!.env.example
+config/runtime_env.local.sh
+config/runtime_env.local.sh.*
+credentials.json
+service-account.json
+*.pem
+*.key
+discord_reaction_bot_state.json
+google_calendar_sync_state.json
+*.csv.bak.*
+
+# Local/editor noise
+.DS_Store
+$CODEX_HOME/

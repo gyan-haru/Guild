@@ -1,0 +1,47 @@
+name: saga-scraping
+
+x-scraping-environment: &scraping-environment
+  APP_ENV: ${APP_ENV:-development}
+  PYTHONUNBUFFERED: "1"
+  SCRAPING_DATA_DIR: /app/scraping_data
+  SCRAPING_VENV_DIR: /opt/scraping/.venv
+  TZ: Asia/Tokyo
+
+services:
+  scraper:
+    build: .
+    image: saga-scraping:local
+    working_dir: /app
+    environment: *scraping-environment
+    volumes:
+      - ./:/app
+      - scraping_venv:/opt/scraping/.venv
+    command: ["bash", "run.sh"]
+
+  scraper-automation:
+    profiles: ["automation"]
+    build: .
+    image: saga-scraping:local
+    working_dir: /app
+    environment:
+      <<: *scraping-environment
+      SCRAPING_RUN_CONTEXT: automation
+    volumes:
+      - ./:/app
+      - scraping_venv:/opt/scraping/.venv
+    command: ["bash", "run.sh", "--automation"]
+
+  discord-bot:
+    profiles: ["bot"]
+    build: .
+    image: saga-scraping:local
+    working_dir: /app
+    environment: *scraping-environment
+    volumes:
+      - ./:/app
+      - scraping_venv:/opt/scraping/.venv
+    command: ["bash", "-lc", "source config/runtime_env.sh && python -m saga_scraping.script_discord_reaction_bot"]
+    restart: unless-stopped
+
+volumes:
+  scraping_venv:

@@ -1,0 +1,29 @@
+{
+  "source_name": "sample_manual_batch",
+  "actor_id": "local-operator",
+  "competitions": [
+    {
+      "external_id": "city-001",
+      "title": "地域共創プロジェクト公募 2026",
+      "host": "港区役所",
+      "category": "community",
+      "status": "discovered",
+      "deadline_at": "2026-05-15T09:00:00+09:00",
+      "summary": "地域事業者と住民を巻き込んだ共創企画を募集する。",
+      "requirements_text": "企画提案、実施体制、地域連携実績、KPI 設計が必要。",
+      "source_url": "https://example.com/competitions/city-001"
+    },
+    {
+      "external_id": "city-002",
+      "title": "観光回遊性向上コンペ 2026",
+      "host": "観光振興機構",
+      "category": "tourism",
+      "status": "discovered",
+      "deadline_at": "2026-05-28T18:00:00+09:00",
+      "summary": "観光客の回遊性向上をテーマに実証案件を募集する。",
+      "requirements_text": "調査設計、広報計画、効果測定、実施スケジュールが必要。",
+      "source_url": "https://example.com/competitions/city-002"
+    }
+  ]
+}
+

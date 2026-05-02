@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.env
+frontend/node_modules/
+frontend/.next/
+backend/storage/*
+!backend/storage/.gitkeep
+scraping_data/

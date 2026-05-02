@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+PyMuPDF
+pandas
+google-auth
+gspread
+openai
+discord.py

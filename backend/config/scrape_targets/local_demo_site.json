@@ -1,0 +1,17 @@
+{
+  "site_name": "local-demo-site",
+  "enabled": true,
+  "list_url": "https://example.com/competitions",
+  "detail_rule": {
+    "link_selector": "article a",
+    "url_prefix": "https://example.com"
+  },
+  "extract_fields": {
+    "title_selector": "h1",
+    "summary_selector": ".summary",
+    "deadline_selector": ".deadline",
+    "host_selector": ".host"
+  },
+  "notes": "M2 初期の scrape target 雛形。まずは手動 import を主運用とし、後続で scraper 実装に差し替える。"
+}
+

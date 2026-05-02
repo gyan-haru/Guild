@@ -1,0 +1,146 @@
+name: guild-os
+
+x-backend-env: &backend-env
+  DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-agent}:${POSTGRES_PASSWORD:-agent}@postgres:5432/${POSTGRES_DB:-agent_system}
+  OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+  EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-local_hash}
+  EMBEDDING_MODEL: ${EMBEDDING_MODEL:-text-embedding-3-small}
+  EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-128}
+  STORAGE_ROOT: ${STORAGE_ROOT:-/app/storage}
+  DEFAULT_ACCESS_SCOPE: ${DEFAULT_ACCESS_SCOPE:-community}
+  CHUNK_SIZE_CHARS: ${CHUNK_SIZE_CHARS:-900}
+  CHUNK_OVERLAP_CHARS: ${CHUNK_OVERLAP_CHARS:-150}
+  SEARCH_TOP_K: ${SEARCH_TOP_K:-5}
+  OBJECT_STORAGE_ENDPOINT: ${OBJECT_STORAGE_ENDPOINT:-http://localhost:9000}
+  OBJECT_STORAGE_BUCKET: ${OBJECT_STORAGE_BUCKET:-agent-system}
+  FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:3000}
+  GUILD_OS_API_KEY: ${GUILD_OS_API_KEY:-}
+  GUILD_OS_API_BASE_URL: ${GUILD_OS_DOCKER_API_BASE_URL:-http://backend:8000/api/v1}
+  DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN:-}
+  DISCORD_GUILD_ID: ${DISCORD_GUILD_ID:-}
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-agent_system}
+      POSTGRES_USER: ${POSTGRES_USER:-agent}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-agent}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-agent} -d ${POSTGRES_DB:-agent_system}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  migrate:
+    build:
+      context: ./backend
+    environment:
+      <<: *backend-env
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  backend:
+    build:
+      context: ./backend
+    environment:
+      <<: *backend-env
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - backend_storage:/app/storage
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "python -c \"import json, urllib.request; data=json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/healthz', timeout=5)); raise SystemExit(0 if data.get('status') == 'ok' else 1)\"",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  bot:
+    profiles: ["discord"]
+    build:
+      context: ./backend
+    environment:
+      <<: *backend-env
+    command: ["python", "-m", "app.discord_bot"]
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  scraper:
+    profiles: ["scraper"]
+    build:
+      context: .
+      dockerfile: infra/docker/scraper.Dockerfile
+    env_file:
+      - .env
+    environment:
+      GUILD_OS_API_BASE_URL: ${GUILD_OS_DOCKER_API_BASE_URL:-http://backend:8000/api/v1}
+      GUILD_OS_API_KEY: ${GUILD_OS_API_KEY:-}
+      SCRAPING_DATA_DIR: /app/scraping_data
+      SCRAPING_URL_LOG_PATH: /app/scraping_data/crawled_urls.txt
+      SCRAPING_IMPORT_SOURCE_NAME: ${SCRAPING_IMPORT_SOURCE_NAME:-saga_scraper_csv}
+      SCRAPING_RUNNER: ${SCRAPING_RUNNER:-copied}
+      SCRAPING_SRC_DIR: /app/scraping_src
+      ENABLE_PROPOSAL_LLM_ENRICHMENT: ${ENABLE_PROPOSAL_LLM_ENRICHMENT:-0}
+      ENABLE_SAGA_DEPARTMENT_LIST_SCRAPE: ${ENABLE_SAGA_DEPARTMENT_LIST_SCRAPE:-1}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      PROPOSAL_WEBHOOK_URL: ${PROPOSAL_WEBHOOK_URL:-}
+      DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL:-}
+    volumes:
+      - scraping_data:/app/scraping_data
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: "no"
+
+  scraper-import:
+    profiles: ["scraper-import"]
+    build:
+      context: .
+      dockerfile: infra/docker/scraper.Dockerfile
+    environment:
+      GUILD_OS_API_BASE_URL: ${GUILD_OS_DOCKER_API_BASE_URL:-http://backend:8000/api/v1}
+      GUILD_OS_API_KEY: ${GUILD_OS_API_KEY:-}
+      SCRAPING_IMPORT_SOURCE_NAME: ${SCRAPING_IMPORT_SOURCE_NAME:-saga_scraper_csv}
+      SCRAPING_IMPORT_BATCH_SIZE: ${SCRAPING_IMPORT_BATCH_SIZE:-100}
+    volumes:
+      - "${EXTERNAL_SCRAPING_DIR:-./scraping_data}:/external_scraping:ro"
+    depends_on:
+      backend:
+        condition: service_healthy
+    entrypoint: ["python", "scripts/import_scraping_csv_to_guild_os.py"]
+    command: ["--dir", "/external_scraping", "--known-scraping-csvs"]
+    restart: "no"
+
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-http://localhost:8000/api/v1}
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  backend_storage:
+  scraping_data:

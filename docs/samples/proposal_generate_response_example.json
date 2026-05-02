@@ -1,0 +1,134 @@
+{
+  "id": "88888888-8888-8888-8888-888888888888",
+  "competition_id": "22222222-2222-2222-2222-222222222222",
+  "session_id": "66666666-6666-6666-6666-666666666666",
+  "version_no": 1,
+  "format": "markdown",
+  "storage_path": "/Users/harrn/コンペ/backend/storage/proposals/66666666-6666-6666-6666-666666666666/v001/proposal.md",
+  "summary": "地域共創プロジェクト公募 2026 の提案書ドラフト v1。 評価 discuss と体制案 `安定実行型` を踏まえて Markdown で初稿化しました。",
+  "created_at": "2026-04-18T10:00:00+09:00",
+  "markdown_content": "# 地域共創プロジェクト公募 2026 提案書ドラフト\n\n- session: 地域共創の0→1案を詰める\n- version: v001\n- generated_at: 2026-04-18T10:00:00+09:00\n\n## 1. 背景と課題\n\n地域共創プロジェクト公募 2026 では、地域事業者と住民が一緒に関われる仕組みづくり / 協働体制と KPI の明確化 を重要論点として扱っています。\n\n現時点の要件読解では、協働体制、実施の具体性、成果指標の明確さが採択判断に影響しやすいと整理しました。\n\n主な根拠は `city-001-requirements.txt` にある要件記述です。\n\n## 2. 提案目的\n\n本提案は、地域の小さな商店と住民が一緒に参加できる回遊型の企画を考えたい。最初はイベントではなく、日常導線に小さな参加ポイントをつくる案を考えている… を核に据えます。\n\n初期評価は `discuss` で、score 0.68 / confidence 0.74 を踏まえ、強みを伸ばしつつ弱い論点を先回りで補う設計を目指します。\n\n## 3. 実施内容\n\n1. **要件再整理と実施設計**: 公募要件と現場条件を突き合わせ、対象者、参加導線、協働先の役割を確定します。\n2. **小さく試す実証フェーズ**: 本番前に小規模な導入または試行を置き、運営負荷と反応を確認します。\n3. **実施と改善**: 実施後に定量・定性の両面で振り返り、次回展開につなげる改善点まで整理します。\n\n## 4. 実施体制\n\n主たる体制案は `安定実行型` を採用します。\n- **企画責任者**: コミュニティメンバーA（合同会社A） / role fit 0.88 / availability 0.91\n- **PM / ディレクター**: コミュニティメンバーB（一般社団法人C） / role fit 0.81 / availability 0.88\n\n## 5. スケジュール\n\n| フェーズ | 主目的 | 主な内容 |\n| --- | --- | --- |\n| Month 1 | 要件整理 / リサーチ | 対象者ヒアリング、課題仮説整理、協働先調整 |\n| Month 2 | 準備 / 告知設計 | 試行版の検証、告知導線設計、募集素材準備 |\n| Month 3 | 本実施 | 告知、参加導線運用、本番実施 |\n| Month 4 | 効果測定 / 報告 | KPI 集計、改善点整理、次回提案への接続 |\n\n## 6. KPI\n\n- 参加者または接点数: 実施対象に応じて到達人数を記録する\n- 協働先数: 連携した事業者・団体・住民組織の数を追う\n- 実施後アクション率: 再参加、回遊、問い合わせなど次の行動を確認する\n- 発信到達数: SNS や告知媒体の到達数を補助指標として記録する\n\n## 7. リスク管理\n\n- **要件・方針リスク**: 応募条件の読み違いが残る可能性があります。対応として、提出前に要件整合レビューを入れます。\n- **体制リスク**: 広報 / PR に適した候補が不足しています。対応として、兼務可否と代替候補の確認を先に行います。\n\n## 8. 類似実績\n\n- コミュニティメンバーA: 地域の回遊施策や参加型ワークショップの設計・運営実績を持つ…\n- コミュニティメンバーB: 多主体連携のプロジェクト管理や行政向け伴走支援の経験を持つ…\n\n## 9. 予算骨子\n\n| 費目 | 目安配分 | 補足 |\n| --- | --- | --- |\n| 企画・PM | 20% | 全体設計、調整、進行管理 |\n| 調査・設計 | 18% | 対象理解、要件整理、施策設計 |\n| 制作・広報 | 18% | 制作物、告知、記録 |\n| 運営実施 | 24% | 現場運営、実施体制、事務局対応 |\n| 効果測定・報告 | 11% | KPI 集計、レポート、振り返り |\n| 予備費 | 9% | 不確定要素への調整枠 |\n",
+  "supporting_files": [
+    "/Users/harrn/コンペ/backend/storage/proposals/66666666-6666-6666-6666-666666666666/v001/proposal.md",
+    "/Users/harrn/コンペ/backend/storage/proposals/66666666-6666-6666-6666-666666666666/v001/section_sources.json",
+    "/Users/harrn/コンペ/backend/storage/proposals/66666666-6666-6666-6666-666666666666/v001/input_snapshot.json"
+  ],
+  "sections": [
+    {
+      "section_key": "background",
+      "title": "背景と課題",
+      "body_markdown": "地域共創プロジェクト公募 2026 では、地域事業者と住民が一緒に関われる仕組みづくり / 協働体制と KPI の明確化 を重要論点として扱っています。\n\n現時点の要件読解では、協働体制、実施の具体性、成果指標の明確さが採択判断に影響しやすいと整理しました。\n\n主な根拠は `city-001-requirements.txt` にある要件記述です。",
+      "input_summary": [
+        "competition.summary: 地域事業者と住民が一緒に回遊と参加を生み出す企画を募集",
+        "competition.requirements_text: 協働体制、広報設計、KPI の明記が必要",
+        "search citations: city-001-requirements.txt"
+      ],
+      "citations": [
+        {
+          "citation_id": "document:33333333-3333-3333-3333-333333333333",
+          "document_id": "44444444-4444-4444-4444-444444444444",
+          "competition_id": "22222222-2222-2222-2222-222222222222",
+          "source_type": "competition_document",
+          "document_role": "attachment",
+          "file_name": "city-001-requirements.txt",
+          "source_url": "https://example.com/competitions/city-001/requirements",
+          "chunk_index": 0,
+          "snippet": "応募条件: 地域事業者や住民との協働体制を明記すること。 評価観点: 企画力、地域連携実績、広報設計、KPI の妥当性。",
+          "score": 0.8442,
+          "access_scope": "community",
+          "metadata": {
+            "source_type": "competition_document",
+            "document_role": "attachment",
+            "file_name": "city-001-requirements.txt"
+          }
+        }
+      ]
+    },
+    {
+      "section_key": "purpose",
+      "title": "提案目的",
+      "body_markdown": "本提案は、地域の小さな商店と住民が一緒に参加できる回遊型の企画を考えたい。最初はイベントではなく、日常導線に小さな参加ポイントをつくる案を考えている… を核に据えます。\n\n初期評価は `discuss` で、score 0.68 / confidence 0.74 を踏まえ、強みを伸ばしつつ弱い論点を先回りで補う設計を目指します。",
+      "input_summary": [
+        "session.concept_text: 地域の小さな商店と住民が一緒に参加できる回遊型の企画を考えたい",
+        "session.direction_notes: 観光客だけでなく住民の関与も重視したい",
+        "evaluation: discuss"
+      ],
+      "citations": []
+    },
+    {
+      "section_key": "execution",
+      "title": "実施内容",
+      "body_markdown": "1. **要件再整理と実施設計**: 公募要件と現場条件を突き合わせ、対象者、参加導線、協働先の役割を確定します。\n2. **小さく試す実証フェーズ**: 本番前に小規模な導入または試行を置き、運営負荷と反応を確認します。\n3. **実施と改善**: 実施後に定量・定性の両面で振り返り、次回展開につなげる改善点まで整理します。",
+      "input_summary": [
+        "session.concept_text: 地域の小さな商店と住民が一緒に参加できる回遊型の企画を考えたい",
+        "competition.category: community",
+        "search citations: city-001-requirements.txt"
+      ],
+      "citations": []
+    },
+    {
+      "section_key": "team",
+      "title": "実施体制",
+      "body_markdown": "主たる体制案は `安定実行型` を採用します。\n- **企画責任者**: コミュニティメンバーA（合同会社A） / role fit 0.88 / availability 0.91\n- **PM / ディレクター**: コミュニティメンバーB（一般社団法人C） / role fit 0.81 / availability 0.88",
+      "input_summary": [
+        "team variant: stable",
+        "team score: 0.78",
+        "assignments: 企画責任者=コミュニティメンバーA, PM / ディレクター=コミュニティメンバーB"
+      ],
+      "citations": []
+    },
+    {
+      "section_key": "schedule",
+      "title": "スケジュール",
+      "body_markdown": "| フェーズ | 主目的 | 主な内容 |\n| --- | --- | --- |\n| Month 1 | 要件整理 / リサーチ | 対象者ヒアリング、課題仮説整理、協働先調整 |\n| Month 2 | 準備 / 告知設計 | 試行版の検証、告知導線設計、募集素材準備 |\n| Month 3 | 本実施 | 告知、参加導線運用、本番実施 |\n| Month 4 | 効果測定 / 報告 | KPI 集計、改善点整理、次回提案への接続 |",
+      "input_summary": [
+        "session.stage: refine",
+        "team roles considered: planner, pm, research, pr"
+      ],
+      "citations": []
+    },
+    {
+      "section_key": "kpi",
+      "title": "KPI",
+      "body_markdown": "- 参加者または接点数: 実施対象に応じて到達人数を記録する\n- 協働先数: 連携した事業者・団体・住民組織の数を追う\n- 実施後アクション率: 再参加、回遊、問い合わせなど次の行動を確認する\n- 発信到達数: SNS や告知媒体の到達数を補助指標として記録する",
+      "input_summary": [
+        "competition domain hints: community",
+        "evaluation breakdown: {'skill_match': 0.71, 'track_record_match': 0.66}"
+      ],
+      "citations": []
+    },
+    {
+      "section_key": "risk",
+      "title": "リスク管理",
+      "body_markdown": "- **要件・方針リスク**: 応募条件の読み違いが残る可能性があります。対応として、提出前に要件整合レビューを入れます。\n- **体制リスク**: 広報 / PR に適した候補が不足しています。対応として、兼務可否と代替候補の確認を先に行います。",
+      "input_summary": [
+        "evaluation blockers: 1",
+        "team warnings: 1",
+        "fallback_used: false"
+      ],
+      "citations": []
+    },
+    {
+      "section_key": "track_record",
+      "title": "類似実績",
+      "body_markdown": "- コミュニティメンバーA: 地域の回遊施策や参加型ワークショップの設計・運営実績を持つ…\n- コミュニティメンバーB: 多主体連携のプロジェクト管理や行政向け伴走支援の経験を持つ…",
+      "input_summary": [
+        "member experience_text: 実施体制候補のプロフィールを参照",
+        "selected team variant: stable"
+      ],
+      "citations": []
+    },
+    {
+      "section_key": "budget",
+      "title": "予算骨子",
+      "body_markdown": "| 費目 | 目安配分 | 補足 |\n| --- | --- | --- |\n| 企画・PM | 20% | 全体設計、調整、進行管理 |\n| 調査・設計 | 18% | 対象理解、要件整理、施策設計 |\n| 制作・広報 | 18% | 制作物、告知、記録 |\n| 運営実施 | 24% | 現場運営、実施体制、事務局対応 |\n| 効果測定・報告 | 11% | KPI 集計、レポート、振り返り |\n| 予備費 | 9% | 不確定要素への調整枠 |",
+      "input_summary": [
+        "selected roles: planner, pm, research, pr",
+        "budget style: 金額未確定のため配分比率で表現"
+      ],
+      "citations": []
+    }
+  ],
+  "fallback_used": false,
+  "masking_applied": true
+}
